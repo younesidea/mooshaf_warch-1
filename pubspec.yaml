@@ -1,0 +1,103 @@
+name: mooshaf_warch
+description: تطبيق قرآن كريم متطور مع تفسير وارش وصفحات متعددة مع دعم للقراءة والاستماع
+publish_to: 'none'
+version: 1.0.0+1
+# رقم الإصدار والبناء
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: "3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.4.0+3
+  path_provider: ^2.1.0
+  shared_preferences: ^2.2.2
+  shimmer: ^3.0.0
+  provider: ^6.1.1
+  fluttertoast: ^8.2.4
+  audioplayers: ^5.2.1
+  just_audio: ^0.9.36
+  http: ^1.1.0
+  flutter_widget_from_html: ^0.14.7
+  flutter_screenutil: ^5.9.0
+  animations: ^2.0.8
+  go_router: ^12.1.1
+  cached_network_image: ^3.3.1
+  flutter_svg: ^2.0.9
+  percent_indicator: ^4.2.3
+  flutter_colorpicker: ^1.0.3
+  vibration: ^3.1.8
+  flutter_highlight: ^0.7.0
+  flutter_staggered_animations: ^1.1.1
+  url_launcher: ^6.2.2
+  flutter_custom_tabs: ^2.5.0
+  package_info_plus: ^4.2.0
+  flutter_secure_storage: ^8.0.0
+  logger: ^2.0.2+1
+  connectivity_plus: ^5.0.1
+  path: ^1.8.3
+  xml: ^6.3.0
+  intl: ^0.20.2
+  # quran: ^1.0.0 # مؤقتاً لإصلاح المشاكل
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.6
+  build_runner: ^2.4.6
+  json_serializable: ^6.7.1
+  pedantic: ^1.11.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/quran.json
+    - assets/data/tafsir.json
+    - assets/Warsh.png
+    - assets/icon/
+
+  fonts:
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Amiri-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Amiri-BoldItalic.ttf
+          weight: 700
+          style: italic
+
+
+flutter_launcher_icons:
+  image_path: "assets/Warsh.png"
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/Warsh.png"
+  windows:
+    generate: true
+    image_path: "assets/Warsh.png"
+    icon_size: 256
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/Warsh.png
+  android: true
+  ios: true
+  web: false
+  android_gravity: center
+  ios_content_mode: center
+  fullscreen: true
+  web_image_mode: center
